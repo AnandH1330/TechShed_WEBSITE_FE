@@ -1,0 +1,134 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Top Offer Bar
+========================= */
+.top-bar {
+  background: #000;
+  color: #fff;
+  padding: 8px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.top-links a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.top-links a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   Main Header
+========================= */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #000;
+}
+
+/* Header Icons */
+.header-icons {
+  display: flex;
+  align-items: center;
+}
+
+.header-icons span {
+  margin-left: 22px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #000;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-icons span:hover {
+  color: #6a00ff;
+}
+
+/* Cart Badge */
+.cart {
+  position: relative;
+}
+
+.cart small {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: #000;
+  color: #fff;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 11px;
+}
+
+/* =========================
+   Navigation Menu
+========================= */
+.navbar {
+  background: #f2f2f2;
+  padding: 12px 40px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-size: 15px;
+  color: #000;
+  transition: color 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: #6a00ff;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 1024px) {
+  .top-bar {
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+  }
+
+  .main-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar {
+    overflow-x: auto;
+  }
+
+  .nav-links {
+    gap: 15px;
+    white-space: nowrap;
+  }
+}

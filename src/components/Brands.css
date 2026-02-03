@@ -1,0 +1,65 @@
+.brands {
+  padding:40px 60px;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3)  ;
+    max-width: 1400px;
+    margin: 0 auto;
+
+
+}
+
+.brands h2 {
+  font-size: 26px;
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+
+/* OUTER BOX */
+.brands-box {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  max-width: 1100px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+}
+
+/* EACH BRAND */
+.brand-item {
+  padding: 50px 20px;
+  border-right: 1px solid #e5e5e5;
+  font-size: 22px;
+  font-weight: 600;
+  color: #9a9a9a;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+/* REMOVE LAST BORDER */
+.brand-item:last-child {
+  border-right: none;
+}
+
+/* HOVER EFFECT */
+.brand-item:hover {
+  color: #000;
+  background: #fafafa;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .brands-box {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .brand-item {
+    border-bottom: 1px solid #e5e5e5;
+  }
+}
+
+@media (max-width: 500px) {
+  .brands-box {
+    grid-template-columns: 1fr;
+  }
+}
